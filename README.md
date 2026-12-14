@@ -5,132 +5,93 @@
 <h1 align="center">Hi 👋, I'm Vishnu Vardhan</h1>
 
 <p align="center">
-  🚀 <b>Aspiring AI Engineer</b> • 🤖 <b>LLMs &amp; AI Agents</b> • 🐍 <b>Python &amp; FastAPI</b> • 🧠 <b>RAG &amp; Vector Databases</b>
+  🚀 <b>AI Engineer</b> • 🤖 <b>LLMs &amp; Autonomous Agents</b> • 🐍 <b>Python &amp; FastAPI</b> • 🧠 <b>RAG &amp; Vector Systems</b>
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vishnu-vardhan-uppari-797153351/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:uvishnu3568@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Vishnu3568?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+</p>
+
+> **TL;DR:** AI Engineer & Backend Developer building production **LLM agent pipelines**, **RAG workflows**, and **high-throughput APIs** with Python, FastAPI, Node.js, PostgreSQL/MongoDB, and Docker/Cloud tooling.
 
 ***
 
 ## > whoami
 
-```bash
-vishnu@developer:~$ cat Vishnu.py
-```
-
 ```python
+# vishnu@developer:~$ cat Vishnu.py
 class Vishnu:
     def __init__(self):
         self.name = "Vishnu Vardhan Uppari"
         self.role = "AI Engineer & Backend Developer"
-
-        self.currently = (
-            "Architecting autonomous AI agent pipelines, production RAG systems, "
-            "and robust FastAPI backend services."
-        )
-
-        self.telemetry = {
-            "runtimes": ["Gemini 1.5/2.0 Pro", "OpenAI GPT-4o"],
-            "vector_engines": ["pgvector", "ChromaDB"],
-            "agent_frameworks": ["LangGraph", "LangChain", "Autonomous Workflows"],
-            "backend_core": ["FastAPI", "Async Python", "MongoDB / PostgreSQL"]
+        self.focus = ["LLMs & Autonomous Agents", "RAG Architectures", "FastAPI & Node.js APIs"]
+        self.stack = {
+            "ai_ml": ["Gemini", "OpenAI", "LangChain", "PyTorch", "TensorFlow", "Scikit-Learn"],
+            "backend_data": ["Python", "Node.js", "FastAPI", "PostgreSQL (pgvector)", "MongoDB", "MySQL"],
+            "cloud_devops": ["Docker", "AWS", "GCP", "Jenkins", "GitHub Actions"],
         }
+        self.goal = "Build resilient, self-healing AI systems that solve real-world problems."
 
-        self.focus = [
-            "AI Engineering",
-            "Autonomous Agents",
-            "RAG Architectures",
-            "High-Throughput APIs",
-            "Distributed Systems"
-        ]
-
-        self.goal = (
-            "Build production-grade, self-healing AI applications and contribute "
-            "to resilient systems that solve complex real-world challenges."
-        )
-
-        self.belief = (
-            "Consistency compounds. Learn deeply, build often, and "
-            "understand every line of code."
-        )
-
-    def say_hi(self):
-        print("Welcome to my GitHub! Engineering production-grade AI systems and autonomous agents 🚀")
-
-me = Vishnu()
-me.say_hi()
+Vishnu()
 ```
 
 ***
 
-## > current_focus
+## > current_focus & roadmap
 
-- 🐍 Engineering robust backend APIs and microservices using **Python** and **FastAPI**.
-- 🤖 Integrating Large Language Models (**LLMs**) and orchestrating autonomous **AI Agents**.
-- 🧠 Designing Retrieval-Augmented Generation (**RAG**) workflows and optimizing **SQL** databases.
-
-***
-
-## > roadmap
-
-- [x] **Python** (OOP, Design Patterns, Scripting)
-- [x] **FastAPI** (Async APIs, Dependency Injection, Microservices)
-- [x] **SQL & pgvector** (PostgreSQL, Vector Embeddings, Schema Design)
-- [x] **Git & CI/CD** (GitHub Actions, Automation Pipelines)
-- [x] **LLMs & Prompt Engineering** (Gemini 1.5/2.0, OpenAI, Structured Outputs)
-- [x] **RAG Systems** (Vector Search, Hybrid Retrieval, GridFS)
-- [x] **AI Agents** (Multi-stage Pipelines, Tool Calling, AST Sandboxes)
-- [ ] **Production Scaling** (Docker Orchestration, Kubernetes, LangSmith Observability)
+- 🐍 **Backend & APIs**: Async microservices in **Python (FastAPI)** and **Node.js** backed by **PostgreSQL** & **MongoDB**.
+- 🤖 **AI Agents & RAG**: Multi-stage LLM pipelines, tool calling, AST sandboxes, and vector retrieval.
+- 📈 **Roadmap**:
+  - [x] **Core Backend & Data** — Python OOP, FastAPI, PostgreSQL + pgvector, MongoDB, MySQL
+  - [x] **AI Engineering** — Gemini / OpenAI structured outputs, RAG pipelines, multi-agent validation
+  - [x] **DevOps & QA** — Git, GitHub Actions CI/CD, Docker, Selenium, Postman
+  - [ ] **Production Scaling** — Kubernetes orchestration, distributed tracing & LangSmith observability
 
 ***
 
 ## > tech_stack
 
 <table width="100%">
-  <thead>
-    <tr>
-      <th align="center">💻 Languages & QA</th>
-      <th align="center">🤖 AI & Machine Learning</th>
-      <th align="center">🗄️ Databases & Storage</th>
-      <th align="center">☁️ DevOps & Tools</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" valign="top">
-        <p><b>Languages & Backend</b></p>
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=py,nodejs" alt="Python & Node.js" />
-        </a>
-        <br/><br/>
-        <p><b>Testing & QA</b></p>
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=selenium" alt="Selenium" />
-        </a>
-      </td>
-      <td align="center" valign="top">
-        <p><b>Frameworks & Libraries</b></p>
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,pandas,opencv,sklearn" alt="AI & ML" />
-        </a>
-      </td>
-      <td align="center" valign="top">
-        <p><b>SQL & NoSQL</b></p>
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="Databases" />
-        </a>
-      </td>
-      <td align="center" valign="top">
-        <p><b>DevOps & Cloud</b></p>
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=docker,aws,jenkins,gcp" alt="DevOps" />
-        </a>
-        <br/><br/>
-        <p><b>Tools & Version Control</b></p>
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postman,git,github" alt="Tools" />
-        </a>
-      </td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th align="center">💻 Languages, Backend &amp; QA</th>
+<th align="center">🤖 AI &amp; Machine Learning</th>
+<th align="center">🗄️ Databases &amp; Storage</th>
+<th align="center">☁️ DevOps, Cloud &amp; Tools</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" valign="top">
+<b>Languages &amp; Backend</b><br/>
+<img src="https://skillicons.dev/icons?i=py,nodejs" alt="Python, Node.js" /><br/>
+<sub>Python · Node.js</sub><br/><br/>
+<b>Testing &amp; QA</b><br/>
+<img src="https://skillicons.dev/icons?i=selenium" alt="Selenium" /><br/>
+<sub>Selenium</sub>
+</td>
+<td align="center" valign="top">
+<b>Frameworks &amp; Libraries</b><br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,pandas,opencv,sklearn" alt="TensorFlow, PyTorch, Pandas, OpenCV, Scikit-Learn" /><br/>
+<sub>TensorFlow · PyTorch · Pandas · OpenCV · Scikit-Learn</sub>
+</td>
+<td align="center" valign="top">
+<b>SQL &amp; NoSQL</b><br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="MongoDB, MySQL, PostgreSQL" /><br/>
+<sub>MongoDB · MySQL · PostgreSQL</sub>
+</td>
+<td align="center" valign="top">
+<b>DevOps &amp; Cloud</b><br/>
+<img src="https://skillicons.dev/icons?i=docker,aws,jenkins,gcp" alt="Docker, AWS, Jenkins, Google Cloud" /><br/>
+<sub>Docker · AWS · Jenkins · GCP</sub><br/><br/>
+<b>Tools &amp; Version Control</b><br/>
+<img src="https://skillicons.dev/icons?i=postman,git,github" alt="Postman, Git, GitHub" /><br/>
+<sub>Postman · Git · GitHub</sub>
+</td>
+</tr>
+</tbody>
 </table>
 
 ***
@@ -143,7 +104,6 @@ me.say_hi()
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Vishnu3568&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=A970FF&text_color=8B949E" alt="Vishnu's GitHub Stats" />
-  &nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishnu3568&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
 </p>
 
@@ -151,50 +111,44 @@ me.say_hi()
 
 ## > contribution_3d
 
-<div align="left">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
-</div>
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
 
 ***
 
 ## > projects
 
-`[01]` **Apex Excel AI** — High-performance pharmaceutical data integration & irregularity detection platform automating schema unification and anomaly detection.
-- **Architecture**: Automated Schema Normalization $\rightarrow$ Gemini Multimodal LLM Extraction $\rightarrow$ GridFS / MongoDB Document Store $\rightarrow$ Real-time Anomaly Reports.
-- **Performance**: Zero-shot multimodal extraction with schema anomaly classification across heterogeneous datasets.
+`[01]` **Apex Excel AI** — Pharmaceutical data integration & irregularity detection platform automating schema unification and anomaly reporting.
+- **Flow**: Schema Normalization → Gemini Multimodal Extraction → GridFS / MongoDB Store → Anomaly Alerts
 - **Stack**: `FastAPI` | `Google Gemini API` | `MongoDB` | `Pandas` | `GridFS`
 
-`[02]` **ForgeFlow AI** — Compiler-driven application generator transforming natural language into validated, executable software blueprints with automated schema repair and sandbox validation.
+`[02]` **[ForgeFlow AI](https://github.com/Vishnu3568/Compiler-Driven-Application-Generator)** — Compiler-driven AI agent generator converting natural language specs into validated, executable blueprints.
 
 ```mermaid
 graph LR
   A[Natural Language Spec] --> B[Multi-Stage LLM Agents]
-  B --> C{AST Syntax & Schema Check}
-  C -- Error Detected --> D[Self-Correcting Repair Loop]
+  B --> C{AST & Schema Check}
+  C -- Error --> D[Self-Repair Loop]
   D --> B
-  C -- Validated --> E[(Isolated SQLite Sandbox)]
+  C -- Valid --> E[(SQLite Sandbox)]
   E --> F[Production Blueprint]
 ```
 
-- **Performance**: Sub-100ms AST schema validation in sandboxed SQLite execution with automated self-correction.
+- **Performance**: Sub-100ms AST schema validation in an isolated SQLite sandbox with automated self-correction.
 - **Stack**: `FastAPI` | `LLM Agents` | `TypeScript` | `SQLite Sandbox` | `Pydantic`
 
-`[03]` **CV Enhancer AI** — Full-stack AI-powered resume parsing and content enhancement platform with template generation.
-- **Architecture**: Document Stream Extraction (`docx`/`pdf`) $\rightarrow$ Contextual Prompt Engineering $\rightarrow$ Structured Output Formatting $\rightarrow$ Downloadable Artifacts.
-- **Performance**: Structured Pydantic extraction ensuring 100% schema compliance for LaTeX & Markdown resume generation.
+`[03]` **[CV Enhancer AI](https://github.com/Vishnu3568/CV-Enhancer-ai)** — Full-stack AI resume parsing and enhancement platform generating schema-compliant LaTeX & Markdown resumes.
+- **Flow**: Document Stream (`docx`/`pdf`) → Contextual Prompting → Pydantic Validation → Exportable Artifacts
 - **Stack**: `FastAPI` | `React` | `OpenAI API` | `python-docx` | `PyPDF2`
 
-`[04]` **PrimeTrade Sentiment Analysis** — Quantitative data science pipeline analyzing Bitcoin trader performance vs. Fear & Greed sentiment regimes.
-- **Architecture**: Time-series Regimes $\rightarrow$ Behavioral Distribution Clustering $\rightarrow$ Statistical Hypothesis Testing $\rightarrow$ Predictive Modeling.
-- **Performance**: Statistically significant alpha identification across extreme market fear/greed volatility regimes.
+`[04]` **[ControlPlane](https://github.com/Vishnu3568/ControlPlane)** — Local-first personal engineering, learning, and entrepreneurship command center for tracking systems, projects, and execution.
+- **Stack**: `JavaScript` | `Developer Tooling` | `System Architecture`
+
+`[05]` **[PrimeTrade Sentiment Analysis](https://github.com/Vishnu3568/primetrade-sentiment-analysis)** — Quantitative data science pipeline analyzing Bitcoin trader performance across Fear & Greed market regimes.
 - **Stack**: `Python` | `Scikit-Learn` | `Pandas` | `Seaborn` | `Statsmodels`
 
 ***
 
-
 ## > contribution_snake
-
-### 🐍 THE DARK MARK... WAIT, NO — THE CONTRIBUTION BASILISK
 
 <img src="assets/rainbow_line.svg" width="100%" />
 
@@ -204,29 +158,15 @@ graph LR
   <img alt="github contribution grid snake animation" src="assets/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<p align="center">
-  🐍 <i>"Not Slytherin, not Slytherin..." — The Sorting Hat</i><br />
-  🦁 <i>"GRYFFINDOR!" — And so it was decided</i>
-</p>
-
 ***
 
 ## > connect
 
 <p align="center">
-  <i>I'm always open to collaborating on backend systems, open source contributions, or just a good tech conversation.</i>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/vishnu-vardhan-uppari-797153351/">
-    <img src="https://img.shields.io/badge/LET'S_CONNECT_ON_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:uvishnu3568@gmail.com">
-    <img src="https://img.shields.io/badge/DROP_ME_AN_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://discord.com">
-    <img src="https://img.shields.io/badge/FIND_ME_ON_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
+  <i>Open to collaborating on AI Engineering, Backend Systems, and Open Source.</i><br/><br/>
+  <a href="https://www.linkedin.com/in/vishnu-vardhan-uppari-797153351/">LinkedIn</a> •
+  <a href="mailto:uvishnu3568@gmail.com">uvishnu3568@gmail.com</a> •
+  <a href="https://github.com/Vishnu3568">GitHub Profile</a>
 </p>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A970FF,100:58A6FF&height=100&section=footer" width="100%" />
